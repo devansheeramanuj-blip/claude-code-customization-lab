@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-customization-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hands-on lab for Claude Code customisation",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  }
+}
